@@ -1,0 +1,39 @@
+# ==============================================================================
+# Quantitative Renewable-Sector Forecasting & Trading Intelligence System
+# Third-Party Dependencies (requirements.txt)
+# ==============================================================================
+
+# Core Data & APIs
+pandas==2.2.2
+numpy==1.26.4
+yfinance==0.2.66
+
+# Mathematical & Scientific
+scipy==1.17.1
+pykalman==0.11.2
+
+# Statistical Modeling & Econometrics
+statsmodels==0.14.5
+arch==8.0.0
+pmdarima==2.1.1
+hmmlearn==0.3.3
+ruptures==1.1.10
+
+# Machine Learning & Explainability
+scikit-learn==1.7.1
+xgboost==2.1.4
+lightgbm==4.6.0
+shap==0.51.0
+optuna==4.8.0
+
+# Deep Learning
+# Note: For GPU/CUDA support, install the corresponding variant of PyTorch.
+# For example, on Windows with CUDA 12.1, you can install:
+# pip install torch==2.5.1+cu121 --find-links https://download.pytorch.org/whl/torch_stable.html
+torch==2.5.1
+
+# Visualizations & Dashboards
+matplotlib==3.10.0
+seaborn==0.13.2
+plotly==6.4.0
+streamlit==1.51.0

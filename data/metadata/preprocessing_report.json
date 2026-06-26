@@ -1,0 +1,38 @@
+{
+  "preprocessed_at": "2026-06-20T15:52:01.165301Z",
+  "input_path": "D:\\Project\\Quantitative trading\\data\\processed\\merged_market_data.csv",
+  "output_path": "D:\\Project\\Quantitative trading\\data\\processed\\preprocessed_data.csv",
+  "final_rows": 2808,
+  "final_cols": 73,
+  "date_start": "2015-01-02",
+  "date_end": "2026-06-18",
+  "ffill_cap_days": 2,
+  "nulls_removed": 0,
+  "target_columns": {
+    "regression": [
+      "tata_target_return",
+      "ntpc_target_return",
+      "nhpc_target_return",
+      "sjvn_target_return",
+      "jsw_target_return",
+      "suzlon_target_return"
+    ],
+    "classification": [
+      "tata_target_direction",
+      "ntpc_target_direction",
+      "nhpc_target_direction",
+      "sjvn_target_direction",
+      "jsw_target_direction",
+      "suzlon_target_direction"
+    ],
+    "ranking": [
+      "tata_target_rank",
+      "ntpc_target_rank",
+      "nhpc_target_rank",
+      "sjvn_target_rank",
+      "jsw_target_rank",
+      "suzlon_target_rank"
+    ]
+  },
+  "lookahead_guard_note": "All target_* columns are next-day values via .shift(-1). Feature engineering must use only rows t to predict targets at t+1. Walk-forward CV must respect this boundary strictly."
+}

@@ -1,0 +1,55 @@
+{
+  "merged_at": "2026-06-20T15:51:51.393333Z",
+  "merge_type": "inner join on Date",
+  "final_rows": 2810,
+  "final_cols": 36,
+  "date_start": "2015-01-01",
+  "date_end": "2026-06-19",
+  "individual_stocks": {
+    "tata": {
+      "rows": 2832,
+      "start": "2015-01-01",
+      "end": "2026-06-19"
+    },
+    "ntpc": {
+      "rows": 2832,
+      "start": "2015-01-01",
+      "end": "2026-06-19"
+    },
+    "nhpc": {
+      "rows": 2832,
+      "start": "2015-01-01",
+      "end": "2026-06-19"
+    },
+    "sjvn": {
+      "rows": 2832,
+      "start": "2015-01-01",
+      "end": "2026-06-19"
+    },
+    "jsw": {
+      "rows": 2832,
+      "start": "2015-01-01",
+      "end": "2026-06-19"
+    },
+    "suzlon": {
+      "rows": 2832,
+      "start": "2015-01-01",
+      "end": "2026-06-19"
+    },
+    "vix": {
+      "rows": 2810,
+      "start": "2015-01-01",
+      "end": "2026-06-19"
+    }
+  },
+  "rows_lost_per_stock_vs_merged": {
+    "tata": 22,
+    "ntpc": 22,
+    "nhpc": 22,
+    "sjvn": 22,
+    "jsw": 22,
+    "suzlon": 22,
+    "vix": 0
+  },
+  "note": "Inner join keeps only dates where ALL 6 stocks have data. Rows lost reflects NSE holidays, listing gaps, or data gaps specific to each stock.  No forward-fill applied \u2014 downstream models must not assume price continuity."
+}

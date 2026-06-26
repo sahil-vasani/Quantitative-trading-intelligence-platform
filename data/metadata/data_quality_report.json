@@ -1,0 +1,149 @@
+{
+  "tata_power": {
+    "stock": "tata_power",
+    "ticker": "TATAPOWER.NS",
+    "downloaded_at": "2026-06-20T15:51:31.922018Z",
+    "start_date": "2015-01-01",
+    "end_date": "2026-06-19",
+    "raw_rows": 2832,
+    "clean_rows": 2832,
+    "rows_dropped_null": 0,
+    "missing_business_days": 160,
+    "outlier_flags": 0,
+    "null_counts": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Volume": 0
+    },
+    "survivorship_bias_note": "Universe fixed at collection time.  Delisted / merged entities are NOT represented.  All downstream analyses must account for this.",
+    "adjustment_note": "auto_adjust=False.  Raw unadjusted prices stored.  Apply corporate-action corrections in preprocessing."
+  },
+  "ntpc": {
+    "stock": "ntpc",
+    "ticker": "NTPC.NS",
+    "downloaded_at": "2026-06-20T15:51:32.181287Z",
+    "start_date": "2015-01-01",
+    "end_date": "2026-06-19",
+    "raw_rows": 2832,
+    "clean_rows": 2832,
+    "rows_dropped_null": 0,
+    "missing_business_days": 160,
+    "outlier_flags": 0,
+    "null_counts": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Volume": 0
+    },
+    "survivorship_bias_note": "Universe fixed at collection time.  Delisted / merged entities are NOT represented.  All downstream analyses must account for this.",
+    "adjustment_note": "auto_adjust=False.  Raw unadjusted prices stored.  Apply corporate-action corrections in preprocessing."
+  },
+  "nhpc": {
+    "stock": "nhpc",
+    "ticker": "NHPC.NS",
+    "downloaded_at": "2026-06-20T15:51:32.475651Z",
+    "start_date": "2015-01-01",
+    "end_date": "2026-06-19",
+    "raw_rows": 2832,
+    "clean_rows": 2832,
+    "rows_dropped_null": 0,
+    "missing_business_days": 160,
+    "outlier_flags": 0,
+    "null_counts": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Volume": 0
+    },
+    "survivorship_bias_note": "Universe fixed at collection time.  Delisted / merged entities are NOT represented.  All downstream analyses must account for this.",
+    "adjustment_note": "auto_adjust=False.  Raw unadjusted prices stored.  Apply corporate-action corrections in preprocessing."
+  },
+  "sjvn": {
+    "stock": "sjvn",
+    "ticker": "SJVN.NS",
+    "downloaded_at": "2026-06-20T15:51:32.966674Z",
+    "start_date": "2015-01-01",
+    "end_date": "2026-06-19",
+    "raw_rows": 2832,
+    "clean_rows": 2832,
+    "rows_dropped_null": 0,
+    "missing_business_days": 160,
+    "outlier_flags": 0,
+    "null_counts": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Volume": 0
+    },
+    "survivorship_bias_note": "Universe fixed at collection time.  Delisted / merged entities are NOT represented.  All downstream analyses must account for this.",
+    "adjustment_note": "auto_adjust=False.  Raw unadjusted prices stored.  Apply corporate-action corrections in preprocessing."
+  },
+  "jsw_energy": {
+    "stock": "jsw_energy",
+    "ticker": "JSWENERGY.NS",
+    "downloaded_at": "2026-06-20T15:51:33.298440Z",
+    "start_date": "2015-01-01",
+    "end_date": "2026-06-19",
+    "raw_rows": 2832,
+    "clean_rows": 2832,
+    "rows_dropped_null": 0,
+    "missing_business_days": 160,
+    "outlier_flags": 0,
+    "null_counts": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Volume": 0
+    },
+    "survivorship_bias_note": "Universe fixed at collection time.  Delisted / merged entities are NOT represented.  All downstream analyses must account for this.",
+    "adjustment_note": "auto_adjust=False.  Raw unadjusted prices stored.  Apply corporate-action corrections in preprocessing."
+  },
+  "suzlon": {
+    "stock": "suzlon",
+    "ticker": "SUZLON.NS",
+    "downloaded_at": "2026-06-20T15:51:33.539259Z",
+    "start_date": "2015-01-01",
+    "end_date": "2026-06-19",
+    "raw_rows": 2832,
+    "clean_rows": 2832,
+    "rows_dropped_null": 0,
+    "missing_business_days": 160,
+    "outlier_flags": 2,
+    "null_counts": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Volume": 0
+    },
+    "survivorship_bias_note": "Universe fixed at collection time.  Delisted / merged entities are NOT represented.  All downstream analyses must account for this.",
+    "adjustment_note": "auto_adjust=False.  Raw unadjusted prices stored.  Apply corporate-action corrections in preprocessing."
+  },
+  "india_vix": {
+    "stock": "india_vix",
+    "ticker": "^INDIAVIX",
+    "downloaded_at": "2026-06-20T15:51:33.936909Z",
+    "start_date": "2015-01-01",
+    "end_date": "2026-06-19",
+    "raw_rows": 2810,
+    "clean_rows": 2810,
+    "rows_dropped_null": 0,
+    "missing_business_days": 182,
+    "outlier_flags": 13,
+    "null_counts": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Volume": 0
+    },
+    "survivorship_bias_note": "Universe fixed at collection time.  Delisted / merged entities are NOT represented.  All downstream analyses must account for this.",
+    "adjustment_note": "auto_adjust=False.  Raw unadjusted prices stored.  Apply corporate-action corrections in preprocessing."
+  }
+}
